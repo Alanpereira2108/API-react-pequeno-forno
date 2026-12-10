@@ -1,0 +1,136 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nome": "Juliana Mendes",
+      "email": "juliana@example.com",
+      "password": "$2a$10$aqx4./G7mHliJ61DvPIOp.bmvjm7Sf7yWOuQm2hWEAXyd1KLWZY6G"
+    },
+    {
+      "id": 2,
+      "nome": "Ana Costa",
+      "email": "ana@example.com",
+      "password": "$2a$10$7JN5tO8llpjLxsW2FfT.mePXYps0deR2R8wHYYMf3lpU.ATOcNy3y"
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Pães",
+      "identificador": "paes",
+      "imagem": null
+    },
+    {
+      "id": 2,
+      "nome": "Fermentação Natural",
+      "identificador": "fermentacao-natural",
+      "imagem": null
+    },
+    {
+      "id": 3,
+      "nome": "Integrais e Grãos",
+      "identificador": "integrais-e-graos",
+      "imagem": null
+    },
+    {
+      "id": 4,
+      "nome": "Para Sanduíches",
+      "identificador": "para-sanduiches",
+      "imagem": null
+    },
+    {
+      "id": 5,
+      "nome": "Mais Pedidos",
+      "identificador": "mais-pedidos",
+      "imagem": null
+    },
+    {
+      "id": 6,
+      "nome": "Pães Doces",
+      "identificador": "paes-doces",
+      "imagem": null
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Pão de fermentação natural",
+      "descricaoCurta": "Casca crocante, miolo aberto e 24 h de fermentação lenta.",
+      "descricaoLonga": "Nosso pão mais pedido. A massa descansa 24 horas com fermento natural, o que dá sabor levemente azedinho, casca bem crocante e miolo aberto, úmido e macio. Fica ótimo com manteiga, azeite ou como base para torradas.",
+      "precoPorKg": 22,
+      "ativo": true,
+      "imagem": "/images/products/pao1.webp",
+      "categoriaIds": [1, 2, 5]
+    },
+    {
+      "id": 2,
+      "nome": "Pão rústico",
+      "descricaoCurta": "Assado em forno de lastro, com crosta dourada e farinhada.",
+      "descricaoLonga": "Assado em forno de lastro, o pão rústico tem crosta dourada, farinhada por fora e miolo macio e saboroso. Combina com o café da manhã, com sopas e com tábuas de frios.",
+      "precoPorKg": 19,
+      "ativo": true,
+      "imagem": "/images/products/pao2.webp",
+      "categoriaIds": [1]
+    },
+    {
+      "id": 3,
+      "nome": "Pão multigrãos",
+      "descricaoCurta": "Linhaça, girassol e gergelim sobre uma massa integral macia.",
+      "descricaoLonga": "Massa integral macia com linhaça, girassol e gergelim, com a textura crocante das sementes por dentro. Vai bem com queijos, pastas e ovos no café da manhã.",
+      "precoPorKg": 18,
+      "ativo": true,
+      "imagem": "/images/products/pao3.jpg",
+      "categoriaIds": [1, 3, 5]
+    },
+    {
+      "id": 4,
+      "nome": "Pão italiano",
+      "descricaoCurta": "Miolo úmido e alveolado, ótimo para torradas e sanduíches.",
+      "descricaoLonga": "Miolo úmido e alveolado, com casca fina e dourada. É o pão de sanduíche e de torrada, daqueles que pedem azeite e tomate.",
+      "precoPorKg": 21,
+      "ativo": true,
+      "imagem": "/images/products/pao4.webp",
+      "categoriaIds": [1, 4]
+    },
+    {
+      "id": 5,
+      "nome": "Baguete tradicional",
+      "descricaoCurta": "Casca fina e estalante, miolo leve e cheio de alvéolos.",
+      "descricaoLonga": "Assada todas as manhãs, a baguete tem casca fina que estala ao partir e miolo leve e macio. Perfeita para acompanhar queijos, patês e sopas, ou para fazer sanduíches.",
+      "precoPorKg": 14,
+      "ativo": true,
+      "imagem": "/images/products/pao5.jpg",
+      "categoriaIds": [1, 4]
+    },
+    {
+      "id": 6,
+      "nome": "Focaccia de alecrim",
+      "descricaoCurta": "Macia por dentro, azeitada e perfumada com alecrim e sal.",
+      "descricaoLonga": "Pão achatado, macio e úmido, regado com azeite e finalizado com alecrim e flor de sal. Pode ser servido morno, como entrada, ou recheado em sanduíches.",
+      "precoPorKg": 24,
+      "ativo": true,
+      "imagem": "/images/products/pao6.avif",
+      "categoriaIds": [1]
+    },
+    {
+      "id": 7,
+      "nome": "Pão de centeio",
+      "descricaoCurta": "Sabor marcante, massa densa e úmida, com fermentação lenta.",
+      "descricaoLonga": "Pão de massa densa e úmida, feito com farinha de centeio e fermentação lenta. Tem sabor intenso e combina muito bem com queijos curados, embutidos e manteiga.",
+      "precoPorKg": 23,
+      "ativo": true,
+      "imagem": "/images/products/pao7.jpg",
+      "categoriaIds": [1, 2, 3]
+    },
+    {
+      "id": 8,
+      "nome": "Brioche",
+      "descricaoCurta": "Massa amanteigada, macia e levemente doce.",
+      "descricaoLonga": "Massa rica em manteiga e ovos, bem macia e levemente adocicada, com casca dourada e brilhante. Ótimo para o café da manhã, com geleia, ou para hambúrgueres e sanduíches especiais.",
+      "precoPorKg": 20,
+      "ativo": true,
+      "imagem": "/images/products/pao8.webp",
+      "categoriaIds": [1, 6]
+    }
+  ]
+}
